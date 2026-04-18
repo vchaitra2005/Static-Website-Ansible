@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Splash </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(270deg, #ff6ec4, #7873f5, #42e695, #ff9a9e);
+            background-size: 800% 800%;
+            animation: gradientBG 12s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            text-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 60%;
+            gap: 30px;
+        }
+
+        .card {
+            width: 250px;
+            height: 300px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 20px 30px rgba(0,0,0,0.3);
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+        .card button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: #333;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: #000;
+            color: #fff;
+        }
+
+        /* Floating bubbles */
+        .bubble {
+            position: absolute;
+            bottom: -100px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            animation: rise 10s infinite ease-in;
+        }
+
+        .bubble:nth-child(1) {
+            width: 40px;
+            height: 40px;
+            left: 10%;
+            animation-duration: 8s;
+        }
+
+        .bubble:nth-child(2) {
+            width: 25px;
+            height: 25px;
+            left: 30%;
+            animation-duration: 10s;
+        }
+
+        .bubble:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            left: 50%;
+            animation-duration: 12s;
+        }
+
+        .bubble:nth-child(4) {
+            width: 20px;
+            height: 20px;
+            left: 70%;
+            animation-duration: 9s;
+        }
+
+        .bubble:nth-child(5) {
+            width: 50px;
+            height: 50px;
+            left: 85%;
+            animation-duration: 11s;
+        }
+
+        @keyframes rise {
+            0% {
+                transform: translateY(0);
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-120vh);
+                opacity: 0;
+            }
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            position: absolute;
+            bottom: 10px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Color Splash</h1>
+        <p>Just a fun colorful website </p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Creativity</h2>
+            <p>Explore your ideas</p>
+            <button onclick="alert('Keep creating!')">Click</button>
+        </div>
+
+        <div class="card">
+            <h2> Energy</h2>
+            <p>Stay motivated</p>
+            <button onclick="alert('You got this!')">Click</button>
+        </div>
+
+        <div class="card">
+            <h2> Ideas</h2>
+            <p>Think differently</p>
+            <button onclick="alert('Be unique!')">Click</button>
+        </div>
+    </div>
+
+    <!-- Bubbles -->
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <footer>
+        <p>Made with loveand colors</p>
+    </footer>
+
+</body>
+</html> 

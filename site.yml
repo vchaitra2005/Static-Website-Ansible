@@ -1,0 +1,12 @@
+- name: Deploy Static Website
+  hosts: web
+  become: yes
+
+  vars:
+    site_title: "Chaitra V Portfolio"
+    tagline: "Ansible Deployed Website"
+    year: 2026
+
+  roles:
+    - web
+    
